@@ -1,0 +1,56 @@
+[
+  {
+    "id": "MS-001",
+    "name": "DeathAdder V3 Pro",
+    "category": "Ratones",
+    "manufacturer": "Razer",
+    "powerLevel": 15,
+    "status": "Activo",
+    "description": "Ratón ergonómico inalámbrico de alto rendimiento para eSports."
+  },
+  {
+    "id": "KB-002",
+    "name": "G915 TKL",
+    "category": "Teclados",
+    "manufacturer": "Logitech",
+    "powerLevel": 8,
+    "status": "Activo",
+    "description": "Teclado mecánico inalámbrico de perfil bajo con iluminación RGB LIGHTSYNC."
+  },
+  {
+    "id": "HS-003",
+    "name": "Virtuoso RGB Wireless XT",
+    "category": "Auriculares",
+    "manufacturer": "Corsair",
+    "powerLevel": 22,
+    "status": "Mantenimiento",
+    "description": "Auriculares de alta fidelidad con sonido espacial y conectividad Bluetooth."
+  },
+  {
+    "id": "MN-004",
+    "name": "Odyssey Neo G9",
+    "category": "Monitores",
+    "manufacturer": "Samsung",
+    "powerLevel": 5,
+    "status": "Activo",
+    "description": "Monitor curvo 49\" Mini-LED con resolución Dual QHD y 240Hz."
+  },
+  {
+    "id": "MP-005",
+    "name": "Qck Heavy XXL",
+    "category": "Alfombrillas",
+    "manufacturer": "SteelSeries",
+    "powerLevel": 50,
+    "status": "Activo",
+    "description": "Alfombrilla de tela gruesa para un control máximo y durabilidad."
+  },
+  {
+    "id": "GC-006",
+    "name": "papas fritas",
+    "category": "Otros",
+    "manufacturer": "NVIDIA",
+    "powerLevel": 2,
+    "status": "Activo",
+    "description": "La GPU definitiva con arquitectura Ada Lovelace y 24GB G6X."
+  }
+]
